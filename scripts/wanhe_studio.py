@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """WANHE Studio zero-dependency CLI for AI Agents (Claude Code / Codex / OpenClaw / Cursor).
 
-Calls the live public WANHE Studio Free Tools API (https://ai.wanhe.info/api/free-tools/*)
+Calls the live public WANHE Studio Free Tools API (https://studio.wanhe.info/api/free-tools/*)
 using Python standard library only.
 """
 from __future__ import annotations
@@ -16,7 +16,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-API_BASE = os.getenv("WANHE_STUDIO_API", "https://ai.wanhe.info/api/free-tools").rstrip("/")
+API_BASE = os.getenv("WANHE_STUDIO_API", "https://studio.wanhe.info/api/free-tools").rstrip("/")
 
 
 def _request(method: str, path: str, payload: dict | None = None, timeout: int = 60) -> dict:

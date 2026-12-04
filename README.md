@@ -6,7 +6,7 @@
   <a href="#quick-start">Quick Start</a> ·
   <a href="#cli-examples">CLI Examples</a> ·
   <a href="skills/wanhe-studio/SKILL.md">Agent Skill Spec</a> ·
-  <a href="https://ai.wanhe.info/verticals/studio/">Studio Portal</a> ·
+  <a href="https://studio.wanhe.info/">Studio Portal</a> ·
   <a href="https://wanhe.info">Live Canvas</a> ·
   <a href="README_ZH.md">简体中文</a>
 </p>
@@ -96,7 +96,7 @@ python scripts/wanhe_studio.py translate-image ./assets/aplus-detail.jpg --lang 
 ```
 
 ## Links & Ecosystem
-- **Standalone Studio Promo Portal & Free Web Tools**: https://ai.wanhe.info/verticals/studio/
+- **Standalone Studio Promo Portal & Free Web Tools**: https://studio.wanhe.info/
 - **Live WANHE Studio Production Canvas**: https://wanhe.info
 - **WANHE AI Global Hub**: https://ai.wanhe.info/
 - **License**: [MIT](LICENSE)

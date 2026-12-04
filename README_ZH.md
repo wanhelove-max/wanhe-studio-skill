@@ -5,7 +5,7 @@
 <p align="center">
   <a href="README.md">English</a> ·
   <a href="skills/wanhe-studio/SKILL.md">Agent Skill 规范</a> ·
-  <a href="https://ai.wanhe.info/verticals/studio/">WANHE Studio 独立官网</a> ·
+  <a href="https://studio.wanhe.info/">WANHE Studio 独立官网</a> ·
   <a href="https://wanhe.info">在线画布工作台</a>
 </p>
 
@@ -33,6 +33,6 @@ python scripts/wanhe_studio.py health
 ```
 
 ## 相关入口
-- **WANHE Studio 独立宣传官网 & 免费网页工具**：https://ai.wanhe.info/verticals/studio/
+- **WANHE Studio 独立宣传官网 & 免费网页工具**：https://studio.wanhe.info/
 - **WANHE Studio 在线工作台（26+ 电商与短剧视觉工具）**：https://wanhe.info
 - **WANHE AI 生态总站**：https://ai.wanhe.info/
